@@ -16,12 +16,14 @@ Tiffin sellers who already take WhatsApp orders can use a finished card in their
 
 The owner created the public repository. The generator, fictional sample, sales site, README and outreach guide are committed locally. PNG tests covered one and ten items, invalid counts and oversized labels. Chromium loaded the sample and order brief at 360 px and 1200 px without horizontal overflow.
 
+Published on [GitHub Pages](https://sa9841280-hub.github.io/menuslip/). The live HTML and sample PNG match the locally tested files byte for byte.
+
 ## Next
 
-All project files were pushed to main. GitHub returned HTTP 403 when the connector tried to enable Pages. After the owner enables Pages, verify the live page and sample.
+Show the sample to an interested tiffin seller, prepare their menu from their price list, and collect ₹149 after preview approval.
 
 ## Needed from the owner
 
-In repository Settings → Pages, select Deploy from a branch, main and /(root), then Save. Send the warm-contact pitch in SELL.md to a tiffin seller you know, or approve a specific recipient and draft. Share your UPI receive address privately with the buyer after preview approval.
+Send the warm-contact pitch in SELL.md to a tiffin seller you know, or approve a specific recipient and draft. Share your UPI receive address privately with the buyer after preview approval.
 
 Outreach sent by Codex: 0. Verified revenue: ₹0.
