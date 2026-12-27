@@ -18,10 +18,10 @@ The owner created the public repository. The generator, fictional sample, sales 
 
 ## Next
 
-Publish main and enable GitHub Pages from the root. Verify the live page and sample. The first HTTPS push returned HTTP 403. Recheck repository access before retrying.
+All project files were pushed to main. GitHub returned HTTP 403 when the connector tried to enable Pages. After the owner enables Pages, verify the live page and sample.
 
 ## Needed from the owner
 
-Allow the Codex GitHub connection write access to menuslip if publication remains blocked. Send the warm-contact pitch in SELL.md to a tiffin seller you know, or approve a specific recipient and draft. Share your UPI receive address privately with the buyer after preview approval.
+In repository Settings → Pages, select Deploy from a branch, main and /(root), then Save. Send the warm-contact pitch in SELL.md to a tiffin seller you know, or approve a specific recipient and draft. Share your UPI receive address privately with the buyer after preview approval.
 
 Outreach sent by Codex: 0. Verified revenue: ₹0.
